@@ -1,0 +1,15 @@
+C:\fundamentosdealgoritmo01\scharp\T2_NOTAS\T2_NOTAS\bin\Debug\net9.0\T2_NOTAS.exe
+C:\fundamentosdealgoritmo01\scharp\T2_NOTAS\T2_NOTAS\bin\Debug\net9.0\T2_NOTAS.deps.json
+C:\fundamentosdealgoritmo01\scharp\T2_NOTAS\T2_NOTAS\bin\Debug\net9.0\T2_NOTAS.runtimeconfig.json
+C:\fundamentosdealgoritmo01\scharp\T2_NOTAS\T2_NOTAS\bin\Debug\net9.0\T2_NOTAS.dll
+C:\fundamentosdealgoritmo01\scharp\T2_NOTAS\T2_NOTAS\bin\Debug\net9.0\T2_NOTAS.pdb
+C:\fundamentosdealgoritmo01\scharp\T2_NOTAS\T2_NOTAS\obj\Debug\net9.0\T2_NOTAS.GeneratedMSBuildEditorConfig.editorconfig
+C:\fundamentosdealgoritmo01\scharp\T2_NOTAS\T2_NOTAS\obj\Debug\net9.0\T2_NOTAS.AssemblyInfoInputs.cache
+C:\fundamentosdealgoritmo01\scharp\T2_NOTAS\T2_NOTAS\obj\Debug\net9.0\T2_NOTAS.AssemblyInfo.cs
+C:\fundamentosdealgoritmo01\scharp\T2_NOTAS\T2_NOTAS\obj\Debug\net9.0\T2_NOTAS.csproj.CoreCompileInputs.cache
+C:\fundamentosdealgoritmo01\scharp\T2_NOTAS\T2_NOTAS\obj\Debug\net9.0\T2_NOTAS.sourcelink.json
+C:\fundamentosdealgoritmo01\scharp\T2_NOTAS\T2_NOTAS\obj\Debug\net9.0\T2_NOTAS.dll
+C:\fundamentosdealgoritmo01\scharp\T2_NOTAS\T2_NOTAS\obj\Debug\net9.0\refint\T2_NOTAS.dll
+C:\fundamentosdealgoritmo01\scharp\T2_NOTAS\T2_NOTAS\obj\Debug\net9.0\T2_NOTAS.pdb
+C:\fundamentosdealgoritmo01\scharp\T2_NOTAS\T2_NOTAS\obj\Debug\net9.0\T2_NOTAS.genruntimeconfig.cache
+C:\fundamentosdealgoritmo01\scharp\T2_NOTAS\T2_NOTAS\obj\Debug\net9.0\ref\T2_NOTAS.dll

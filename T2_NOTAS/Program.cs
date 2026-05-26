@@ -32,6 +32,7 @@ namespace T2_NOTAS
             CalcularPromedio(notas, ref promedio, ref mayor, ref menor); 
 
             Console.WriteLine("---Reporte de notas---"); 
+            Console.WriteLine($"cantidad de notas ingresadas : {Cnt_NOTAS}");
             Console.WriteLine($"el promedio es : {promedio}");
             Console.WriteLine($"la nota mayor es : {mayor}");  
             Console.WriteLine($"la nota menor es : {menor}");
@@ -44,7 +45,7 @@ namespace T2_NOTAS
             if(porcentajeDesaprobados > 75 )
             {
                 Console.WriteLine("ALERTA: MAS DEL 75% DE LOS ESTUDIANTES ESTAN DESAPROBANDO ESTE CURSO");; 
-                
+
             }
            
         }
