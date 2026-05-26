@@ -35,8 +35,18 @@ namespace T2_NOTAS
             Console.WriteLine($"el promedio es : {promedio}");
             Console.WriteLine($"la nota mayor es : {mayor}");  
             Console.WriteLine($"la nota menor es : {menor}");
-
-                  
+            int aprobados = ContarAprob(notas);
+            double porcentajeAprobados = (double)aprobados / Cnt_NOTAS * 100;
+            Console.WriteLine($"cantidad de aprobados : {aprobados},{porcentajeAprobados}%");
+            int desaprobados = Cnt_NOTAS - aprobados;
+            double porcentajeDesaprobados = (double)desaprobados / Cnt_NOTAS * 100;
+            Console.WriteLine($"cantidad de desaprobados : {desaprobados},{porcentajeDesaprobados}%");
+            if(porcentajeDesaprobados > 75 )
+            {
+                Console.WriteLine("ALERTA: MAS DEL 75% DE LOS ESTUDIANTES ESTAN DESAPROBANDO ESTE CURSO");; 
+                
+            }
+           
         }
         static void CalcularPromedio(double[] notas, ref double promedio , ref double mayor , ref double menor)
         {
