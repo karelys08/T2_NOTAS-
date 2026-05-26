@@ -32,8 +32,12 @@ namespace T2_NOTAS
             CalcularPromedio(notas, ref promedio, ref mayor, ref menor); 
 
             Console.WriteLine("---Reporte de notas---"); 
-            Console.WriteLine($"cantidad de notas ingresadas : {Cnt_NOTAS}");
-            Console.WriteLine($"el promedio es : {promedio}");
+            Console.WriteLine(" notas ingresadas"); 
+            for (int i = 0; i < notas.Length ; i++ )
+            {
+                Console.WriteLine(notas[i]+ " ");
+            }
+           Console.WriteLine($"el promedio es : {promedio}");
             Console.WriteLine($"la nota mayor es : {mayor}");  
             Console.WriteLine($"la nota menor es : {menor}");
             int aprobados = ContarAprob(notas);

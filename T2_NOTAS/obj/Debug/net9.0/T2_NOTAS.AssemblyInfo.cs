@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("T2_NOTAS")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+09009ef0de7e84766d33dabb8dc3f04340bf5b72")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+48c86c0983ae27f1a2f328ce4e4141906d41a252")]
 [assembly: System.Reflection.AssemblyProductAttribute("T2_NOTAS")]
 [assembly: System.Reflection.AssemblyTitleAttribute("T2_NOTAS")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
