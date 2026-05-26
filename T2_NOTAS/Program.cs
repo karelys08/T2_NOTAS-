@@ -29,11 +29,14 @@ namespace T2_NOTAS
             double mayor = 0;
             double menor = 0;
 
-            CalcularPromedio(notas, ref promedio, ref mayor, ref menor);    
+            CalcularPromedio(notas, ref promedio, ref mayor, ref menor); 
+
+            Console.WriteLine("---Reporte de notas---"); 
             Console.WriteLine($"el promedio es : {promedio}");
             Console.WriteLine($"la nota mayor es : {mayor}");  
             Console.WriteLine($"la nota menor es : {menor}");
-            
+
+                  
         }
         static void CalcularPromedio(double[] notas, ref double promedio , ref double mayor , ref double menor)
         {
@@ -43,7 +46,7 @@ namespace T2_NOTAS
             for (int i = 0; i < notas.Length; i++)
             {
                suma = suma + notas[i];
-               ñif (notas[i] > mayor)
+               if (notas[i] > mayor)
                {
                    mayor = notas[i];
                }
@@ -53,6 +56,18 @@ namespace T2_NOTAS
                }
             }
             promedio = suma / notas.Length;
+        }
+        static int ContarAprob(double[] notas)
+        {
+            int aprobados = 0 ;
+            for (int i = 0; i < notas.Length; i++)
+            {
+                if (notas[i] >= 12 )
+                {
+                    aprobados++;
+                }
+            }
+            return aprobados;
         }
     
     }
